@@ -1,3 +1,22 @@
+## Final project: calibrating LocBAM's confidence on KiTS23
+
+This fork adds a post-hoc calibration study of a LocBAM kidney segmentation model: does it make the
+model's voxel probabilities honest, without retraining and without changing the segmentation?
+Summary and results: [`Doc/RESULT.md`](Doc/RESULT.md). Final report: [`Doc/Final_Report.pdf`](Doc/Final_Report.pdf).
+
+### Repository layout
+
+| Folder | Contents |
+|---|---|
+| [`Data/`](Data/) | Case splits, the trained checkpoint and the frozen calibrators; how to get KiTS23 and rebuild the rest. |
+| [`Src/`](Src/) | All code. `Src/Analyses/Calibration/` is the calibration study; `Src/BasicUNet/`, `Src/UNETR/` and `Src/BodyPartRegression/` are the original LocBAM code. |
+| [`Doc/`](Doc/) | Write-ups, pre-registration, result figures and the final report. |
+
+Run scripts from the repository root, e.g. `python Src/Analyses/Calibration/evaluate_calibration.py --help`.
+Install dependencies with `pip install -r requirements.txt`.
+
+---
+
 ## Acknowledgements
 
 This repository provides the source code and training scripts for 3D medical image segmentation models that incorporate **location context**, as described in:

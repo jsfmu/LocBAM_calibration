@@ -21,7 +21,7 @@ CT is guaranteed to line up with the probabilities.
 Writes <cache>/display/<case>.npz and <cache>/display/index.json.
 
 Example:
-  python Analyses/Calibration/build_display_cache.py --cache data/cache/851c43ca5339
+  python Src/Analyses/Calibration/build_display_cache.py --cache Data/cache/851c43ca5339
 """
 import argparse
 import hashlib

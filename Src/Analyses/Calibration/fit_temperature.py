@@ -46,7 +46,7 @@ def pred_region(logits4d, dilate):
     return m
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--cache", required=True, help="data/cache/<hash> folder from cache_logits.py")
+ap.add_argument("--cache", required=True, help="Data/cache/<hash> folder from cache_logits.py")
 ap.add_argument("--cal-frac", type=float, default=0.5)
 ap.add_argument("--voxels-per-case", type=int, default=200_000)
 ap.add_argument("--seed", type=int, default=0)

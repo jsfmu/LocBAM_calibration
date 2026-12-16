@@ -35,7 +35,7 @@ from scipy.ndimage import binary_dilation, generate_binary_structure
 import isotonic_map as iso
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--cache", required=True, help="data/cache/<hash> folder from cache_logits.py")
+ap.add_argument("--cache", required=True, help="Data/cache/<hash> folder from cache_logits.py")
 ap.add_argument("--calibrators", nargs="*", default=None,
                 help="calibrator JSON names inside --cache (default: temperature.json + all calib_*.json)")
 ap.add_argument("--ece-bins", type=int, default=15)

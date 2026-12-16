@@ -23,8 +23,8 @@ Output (local only, under the gitignored data folder):
   <cache>/viewer3d/cases.js           list of built cases with their metrics
 
 Example:
-  python Analyses/Calibration/build_3d_viewer.py --cache data/cache/851c43ca5339 --cases case_00003 case_00032
-  python Analyses/Calibration/build_3d_viewer.py --cache data/cache/851c43ca5339          # every case in display/
+  python Src/Analyses/Calibration/build_3d_viewer.py --cache Data/cache/851c43ca5339 --cases case_00003 case_00032
+  python Src/Analyses/Calibration/build_3d_viewer.py --cache Data/cache/851c43ca5339          # every case in display/
 """
 import argparse
 import base64

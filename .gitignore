@@ -1,4 +1,10 @@
-data/
+# Data/ is ~95 GB locally (KiTS23 images, logit caches, training runs) and stays off git.
+# Only the small files needed to reproduce the results are tracked.
+Data/*
+!Data/README.md
+!Data/splits/
+!Data/calibrators/
+!Data/checkpoint/
 
 # graphify knowledge graph output
 graphify-out/

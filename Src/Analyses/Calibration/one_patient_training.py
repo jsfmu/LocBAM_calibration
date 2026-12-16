@@ -20,7 +20,7 @@ Preprocessing, model, optimiser, clipping and patch sampling come from locbam_re
 Outputs: <out>/<run>/step_XXXXX.pth, <out>/metrics.jsonl (one line per run x step), <out>/config.json
 
 Usage (from the repo root, with the training env):
-  ~/Desktop/proposal_idea/.venv/bin/python Analyses/Calibration/one_patient_training.py --steps 1000 --eval-every 100
+  ~/Desktop/proposal_idea/.venv/bin/python Src/Analyses/Calibration/one_patient_training.py --steps 1000 --eval-every 100
 """
 from __future__ import annotations
 
@@ -44,7 +44,7 @@ from monai.inferers import sliding_window_inference  # noqa: E402
 from monai.losses import DiceLoss  # noqa: E402
 from scipy.ndimage import binary_dilation, generate_binary_structure  # noqa: E402
 
-KITS = Path("data/kits23/dataset")
+KITS = Path("Data/kits23/dataset")
 CLASSES = {1: "kidney", 2: "tumor", 3: "cyst"}
 ECE_BINS, DILATE = 15, 8
 T_GRID = np.exp(np.linspace(np.log(0.25), np.log(20.0), 241))
@@ -162,7 +162,7 @@ def main():
     ap.add_argument("--crops", type=int, default=64)
     ap.add_argument("--lr", type=float, default=0.01)
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--out", default="data/checkpoints/runs/one_patient")
+    ap.add_argument("--out", default="Data/checkpoints/runs/one_patient")
     a = ap.parse_args()
 
     device = get_device("auto")

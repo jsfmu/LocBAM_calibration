@@ -4,8 +4,8 @@
 # Settings otherwise follow BasicUNet/kits_loc_context_cleaned_files.py with -ps small.
 name: kits_locbam_local_fold0
 arch: locbam
-datalist: /Users/j0sep/precision_LocBAM/data/kits_json/kits_local_train_fold0.json
-results_root: /Users/j0sep/precision_LocBAM/data/checkpoints/runs
+datalist: Data/kits_json/kits_local_train_fold0.json
+results_root: Data/checkpoints/runs
 num_classes: 4
 spacing: [1.5, 1.5, 1.5]
 patch_size: [32, 32, 32]

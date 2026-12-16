@@ -35,11 +35,11 @@ Output layout:
   <out_dir>/<checkpoint sha256[:12]>/run.json    run-level settings + per-case Dice
 
 Example:
-  python Analyses/Calibration/cache_logits.py \
-      --checkpoint data/checkpoints/cleaned_KITS23_UNet_final_LocBAM_large_0_0.85.pth \
-      --fold-json  data/kits_bpr_json/dataset_0_hmcluster_bpr_new.json \
+  python Src/Analyses/Calibration/cache_logits.py \
+      --checkpoint Data/checkpoints/cleaned_KITS23_UNet_final_LocBAM_large_0_0.85.pth \
+      --fold-json  Data/kits_bpr_json/dataset_0_hmcluster_bpr_new.json \
       --patch-size large \
-      --remap-prefix /lustre/boost_ai/users/test/stefan.fischer/nnUNet_raw/Dataset012_KiTS23 data/kits_bpr
+      --remap-prefix /lustre/boost_ai/users/test/stefan.fischer/nnUNet_raw/Dataset012_KiTS23 Data/kits_bpr
 """
 
 import argparse
@@ -58,10 +58,10 @@ os.environ.setdefault("PYTORCH_ENABLE_MPS_FALLBACK", "1")
 import numpy as np
 import torch
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
-# BasicUNet/ for `from LocBAM.LocBAM_1D import ...`; BasicUNet/LocBAM for `from config import ...`
-sys.path.insert(0, str(REPO_ROOT / "BasicUNet"))
-sys.path.insert(0, str(REPO_ROOT / "BasicUNet" / "LocBAM"))
+REPO_ROOT = Path(__file__).resolve().parents[3]
+# Src/BasicUNet/ for `from LocBAM.LocBAM_1D import ...`; Src/BasicUNet/LocBAM for `from config import ...`
+sys.path.insert(0, str(REPO_ROOT / "Src" / "BasicUNet"))
+sys.path.insert(0, str(REPO_ROOT / "Src" / "BasicUNet" / "LocBAM"))
 
 import monai  # noqa: E402
 from monai.data import load_decathlon_datalist  # noqa: E402
@@ -87,7 +87,7 @@ from kits_loc_context_cleaned_files import (  # noqa: E402  (top-level classes o
 )
 
 NUM_CLASSES = 4
-# KiTS23 convention, confirmed against the official KiTS23 code: data/kits23/kits23/configuration/labels.py
+# KiTS23 convention, confirmed against the official KiTS23 code: Data/kits23/kits23/configuration/labels.py
 # L24-26 ({1: "kidney", 2: "tumor", 3: "cyst"}). segmentation.nii.gz is loaded without any label remapping.
 # (The notebook legend "Kidney / Mass / Tumor" is wrong for KiTS23.)
 LABEL_MAP = {0: "background", 1: "kidney", 2: "tumor", 3: "cyst"}
@@ -260,7 +260,7 @@ def main():
     ap.add_argument("--checkpoint", required=True, help="trained BasicUnetLocBAMs2 KiTS23 .pth")
     ap.add_argument("--fold-json", required=True, help="dataset_{fold}_hmcluster_bpr_new.json used to train that checkpoint")
     ap.add_argument("--patch-size", choices=PATCH_SIZES, required=True, help="the -ps the checkpoint was trained with")
-    ap.add_argument("--out-dir", default=str(REPO_ROOT / "data" / "cache"))
+    ap.add_argument("--out-dir", default=str(REPO_ROOT / "Data" / "cache"))
     ap.add_argument("--base-dir", default=None, help="base for relative paths in the fold JSON (default: its folder)")
     ap.add_argument("--remap-prefix", nargs=2, action="append", default=[], metavar=("OLD", "NEW"),
                     help="rewrite absolute cluster paths in the JSON; repeatable")

@@ -170,7 +170,7 @@ for meth in a.methods:
             best = (meth, d, mu)
 
 meth, d, mu = best
-cmd = f"python Analyses/Calibration/fit_temperature.py --cache {a.cache} --region pred --dilate {d} --method {meth}"
+cmd = f"python Src/Analyses/Calibration/fit_temperature.py --cache {a.cache} --region pred --dilate {d} --method {meth}"
 json.dump({"criterion": "mean change in whole-volume NLL on held-out calibration patients",
            "folds": folds, "dilations": D, "methods": a.methods, "seed": a.seed,
            "results": {m: {str(d): v for d, v in r.items()} for m, r in results.items()},

@@ -1,9 +1,9 @@
 """Patient-level KiTS23 split for training a LocBAM model locally on this Mac.
 
-Writes two MONAI decathlon JSONs into data/kits_json/:
+Writes two MONAI decathlon JSONs into Data/kits_json/:
   kits_local_train_fold{F}.json  "training": N_TRAIN cases, "validation": N_MONITOR cases (model selection only)
   kits_fold{F}_heldout.json      "validation": the fold's held-out cases, never seen in training or selection
-                                 (this is the --fold-json for Analyses/Calibration/cache_logits.py)
+                                 (this is the --fold-json for Src/Analyses/Calibration/cache_logits.py)
 
 Why a subset: the trainer caches up to 96 training volumes in memory (~0.3 GB each at 1.5 mm),
 which would not fit in 48 GB together with the validation cache.
@@ -13,12 +13,12 @@ import json
 import random
 from pathlib import Path
 
-REPO = Path(__file__).resolve().parents[2]
+REPO = Path(__file__).resolve().parents[3]
 WRONG_FILE_IDS = ["00516", "00223", "00088", "00560"]  # same exclusions as the training script
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--data", default=str(REPO / "data" / "kits23" / "dataset"))
-ap.add_argument("--out", default=str(REPO / "data" / "kits_json"))
+ap.add_argument("--data", default=str(REPO / "Data" / "kits23" / "dataset"))
+ap.add_argument("--out", default=str(REPO / "Data" / "kits_json"))
 ap.add_argument("--fold", type=int, default=0)
 ap.add_argument("--k", type=int, default=5)
 ap.add_argument("--n-train", type=int, default=64)

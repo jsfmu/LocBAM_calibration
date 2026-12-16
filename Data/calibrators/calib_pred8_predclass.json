@@ -1,0 +1,31 @@
+{
+ "method": "predclass",
+ "region": "pred",
+ "dilate": 8,
+ "applied_to": "pred region only, T=1 elsewhere",
+ "n_voxels": 9578712,
+ "voxels_per_case": 200000,
+ "seed": 0,
+ "split": "split.json",
+ "fitted_on": "calibration",
+ "class_counts": [
+  5534417,
+  3287883,
+  656290,
+  100122
+ ],
+ "nll_T1": 0.32709434628486633,
+ "T_by_pred_class": [
+  1.4903542527309999,
+  1.2803327162134504,
+  2.5060649387346188,
+  1.3500928848871911
+ ],
+ "pred_class_counts": [
+  5801653,
+  3218556,
+  546094,
+  12409
+ ],
+ "nll_fit": 0.28643524646759033
+}

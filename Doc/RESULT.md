@@ -139,29 +139,29 @@ Results are from `confidence_usefulness.py`.
 - **No unused KiTS23 cases remain.** Any further KiTS23 result, including confirming isotonic, is exploratory. Confirmation needs a new dataset.
 
 ## 6. Reproduce
-All scripts are in `Analyses/Calibration/`. Data and caches are under `data/` (not in git). Recorded results are in `Analyses/Calibration/results/`.
+All scripts are in `Src/Analyses/Calibration/`. Data and caches are under `Data/` (not in git). Recorded results are in `Doc/results/`.
 
 ```bash
 # 1. split (seed 0, fold 0)
-python Analyses/Calibration/make_kits_local_split.py
-# 2. cache raw logits (exploratory held-out fold; repeat with kits_fold0_unused.json and --out-dir data/cache_confirm for confirmation)
-python Analyses/Calibration/cache_logits.py --checkpoint data/checkpoints/runs/kits_locbam_local_fold0/best_metric_model.pth \
-  --fold-json data/kits_json/kits_fold0_heldout.json --patch-size small --preprocessing coords
+python Src/Analyses/Calibration/make_kits_local_split.py
+# 2. cache raw logits (exploratory held-out fold; repeat with kits_fold0_unused.json and --out-dir Data/cache_confirm for confirmation)
+python Src/Analyses/Calibration/cache_logits.py --checkpoint Data/checkpoints/runs/kits_locbam_local_fold0/best_metric_model.pth \
+  --fold-json Data/kits_json/kits_fold0_heldout.json --patch-size small --preprocessing coords
 # 3. select by 5-fold CV on the calibration patients, then fit on all of them
-python Analyses/Calibration/select_calibrator.py --cache data/cache/851c43ca5339 --methods temperature predclass isotonic --dilations 0 1 2 4 8 12 16
-python Analyses/Calibration/fit_temperature.py --cache data/cache/851c43ca5339 --region pred --dilate 8 --method predclass
+python Src/Analyses/Calibration/select_calibrator.py --cache Data/cache/851c43ca5339 --methods temperature predclass isotonic --dilations 0 1 2 4 8 12 16
+python Src/Analyses/Calibration/fit_temperature.py --cache Data/cache/851c43ca5339 --region pred --dilate 8 --method predclass
 # 4. evaluate (confirmation: run once with the frozen calibrator files)
-python Analyses/Calibration/evaluate_calibration.py --cache data/cache_confirm/851c43ca5339 \
+python Src/Analyses/Calibration/evaluate_calibration.py --cache Data/cache_confirm/851c43ca5339 \
   --calibrators temperature.json calib_pred8_predclass.json --plots
 # 5. usefulness (exploratory)
-python Analyses/Calibration/confidence_usefulness.py --cache data/cache/851c43ca5339 --population pred8
+python Src/Analyses/Calibration/confidence_usefulness.py --cache Data/cache/851c43ca5339 --population pred8
 # 6. viewer
-python Analyses/Calibration/build_display_cache.py --cache data/cache/851c43ca5339   # then open calibration_viewer.ipynb
+python Src/Analyses/Calibration/build_display_cache.py --cache Data/cache/851c43ca5339   # then open calibration_viewer.ipynb
 ```
 
 | Result | File |
 |---|---|
-| Pre-registration | `Analyses/Calibration/CONFIRMATION_PLAN.md` (commit 57c308d) |
+| Pre-registration | `Doc/CONFIRMATION_PLAN.md` (commit 57c308d) |
 | Confirmation | `results/confirmation/metrics.json`, `reliability_fg.png`, `threshold_sweeps.png` |
 | Isotonic (exploratory) | `results/exploratory_isotonic/` |
 | Usefulness (exploratory) | `results/exploratory_usefulness/usefulness.json`, `usefulness.png` (organ region), `usefulness_pred8.json`, `usefulness_pred8.png` (reviewer region) |
