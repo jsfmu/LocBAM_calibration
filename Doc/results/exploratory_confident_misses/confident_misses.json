@@ -1,0 +1,2480 @@
+{
+ "cache": "Data/cache/851c43ca5339",
+ "split": "test",
+ "n_cases": 49,
+ "cases": [
+  "case_00003",
+  "case_00032",
+  "case_00047",
+  "case_00073",
+  "case_00083",
+  "case_00095",
+  "case_00105",
+  "case_00134",
+  "case_00135",
+  "case_00139",
+  "case_00160",
+  "case_00164",
+  "case_00171",
+  "case_00179",
+  "case_00189",
+  "case_00194",
+  "case_00200",
+  "case_00208",
+  "case_00217",
+  "case_00238",
+  "case_00255",
+  "case_00257",
+  "case_00258",
+  "case_00266",
+  "case_00281",
+  "case_00402",
+  "case_00403",
+  "case_00406",
+  "case_00416",
+  "case_00417",
+  "case_00420",
+  "case_00424",
+  "case_00431",
+  "case_00439",
+  "case_00441",
+  "case_00442",
+  "case_00445",
+  "case_00449",
+  "case_00460",
+  "case_00492",
+  "case_00499",
+  "case_00509",
+  "case_00519",
+  "case_00526",
+  "case_00531",
+  "case_00542",
+  "case_00563",
+  "case_00581",
+  "case_00582"
+ ],
+ "region": "organ region: label != 0 OR raw argmax != 0",
+ "outside_means": "farther than 8 voxels from the raw predicted organ",
+ "organ_region_voxels": 8998026,
+ "gt_voxels_in_region": {
+  "background": 543113,
+  "kidney": 5796342,
+  "tumor": 2351193,
+  "cyst": 307378
+ },
+ "percent_of_organ_region": {
+  "T1": {
+   "0.9": {
+    "wrong": {
+     "value": 17.433479298681732,
+     "ci95": [
+      8.775009555085642,
+      27.169713184427216
+     ]
+    },
+    "missed": {
+     "value": 14.429898291025165,
+     "ci95": [
+      5.616429836465955,
+      24.550730505863363
+     ]
+    },
+    "false_organ": {
+     "value": 1.4209449939353365,
+     "ci95": [
+      0.9180812643490112,
+      2.0122173401628465
+     ]
+    },
+    "confusion": {
+     "value": 1.5826360137212316,
+     "ci95": [
+      1.0890518157345628,
+      2.2379843027671047
+     ]
+    },
+    "outside": {
+     "value": 9.731434427951198,
+     "ci95": [
+      1.543361071577883,
+      19.49276512949771
+     ]
+    },
+    "missed_outside": {
+     "value": 9.731434427951198,
+     "ci95": [
+      1.543361071577883,
+      19.49276512949771
+     ]
+    },
+    "missed_kidney": {
+     "value": 2.500570680724861,
+     "ci95": [
+      1.9553274079930478,
+      3.168006988029591
+     ]
+    },
+    "missed_tumor": {
+     "value": 11.079396747686658,
+     "ci95": [
+      2.6798323563395963,
+      21.335054914690183
+     ]
+    },
+    "missed_cyst": {
+     "value": 0.8499308626136444,
+     "ci95": [
+      0.1446907835586346,
+      1.8501088957726621
+     ]
+    },
+    "kidney_as_tumor": {
+     "value": 0.1938980838686174,
+     "ci95": [
+      0.10579638369681539,
+      0.2880189263384251
+     ]
+    },
+    "kidney_as_cyst": {
+     "value": 0.00314513427722925,
+     "ci95": [
+      0.00023670616981274646,
+      0.008322170990704862
+     ]
+    },
+    "tumor_as_kidney": {
+     "value": 0.5873288207880262,
+     "ci95": [
+      0.4050305610488355,
+      0.8045494716953938
+     ]
+    },
+    "tumor_as_cyst": {
+     "value": 0.00501221045593778,
+     "ci95": [
+      0.00039128661533961403,
+      0.011947597501440503
+     ]
+    },
+    "cyst_as_kidney": {
+     "value": 0.13640769653255058,
+     "ci95": [
+      0.0703675573295219,
+      0.22254276882736826
+     ]
+    },
+    "cyst_as_tumor": {
+     "value": 0.6568440677988705,
+     "ci95": [
+      0.23259922230898208,
+      1.2279692635300643
+     ]
+    }
+   },
+   "0.99": {
+    "wrong": {
+     "value": 8.868445145635276,
+     "ci95": [
+      2.411716893329437,
+      16.47292508102108
+     ]
+    },
+    "missed": {
+     "value": 8.280727350643351,
+     "ci95": [
+      1.8276936580762742,
+      16.09759530780556
+     ]
+    },
+    "false_organ": {
+     "value": 0.2782165777249366,
+     "ci95": [
+      0.139532103889129,
+      0.4319240964538601
+     ]
+    },
+    "confusion": {
+     "value": 0.3095012172669872,
+     "ci95": [
+      0.18022716275071846,
+      0.49004675576820445
+     ]
+    },
+    "outside": {
+     "value": 7.320438949609614,
+     "ci95": [
+      0.9875529742442336,
+      15.09355334477637
+     ]
+    },
+    "missed_outside": {
+     "value": 7.320438949609614,
+     "ci95": [
+      0.9875529742442336,
+      15.09355334477637
+     ]
+    },
+    "missed_kidney": {
+     "value": 0.627815478639426,
+     "ci95": [
+      0.34542525323574735,
+      1.0370130268434643
+     ]
+    },
+    "missed_tumor": {
+     "value": 7.214982486158631,
+     "ci95": [
+      0.9246443076823242,
+      15.014490340209168
+     ]
+    },
+    "missed_cyst": {
+     "value": 0.4379293858452954,
+     "ci95": [
+      0.027798310779844418,
+      1.123481341737073
+     ]
+    },
+    "kidney_as_tumor": {
+     "value": 0.025427799386220935,
+     "ci95": [
+      0.006170997743231034,
+      0.050263526817978604
+     ]
+    },
+    "kidney_as_cyst": {
+     "value": 0.0014003071340313975,
+     "ci95": [
+      0.0,
+      0.004377167833731312
+     ]
+    },
+    "tumor_as_kidney": {
+     "value": 0.11998187157938864,
+     "ci95": [
+      0.07184370964890234,
+      0.1897364934796103
+     ]
+    },
+    "tumor_as_cyst": {
+     "value": 0.0009446516380370539,
+     "ci95": [
+      0.0,
+      0.0030469673278101903
+     ]
+    },
+    "cyst_as_kidney": {
+     "value": 0.027772758158289383,
+     "ci95": [
+      0.012019362592552976,
+      0.050883736660219635
+     ]
+    },
+    "cyst_as_tumor": {
+     "value": 0.13397382937101981,
+     "ci95": [
+      0.027251907599264807,
+      0.29460998110233905
+     ]
+    }
+   }
+  },
+  "calib_pred8_predclass": {
+   "0.9": {
+    "wrong": {
+     "value": 12.5281700675237,
+     "ci95": [
+      4.204174227204341,
+      22.31688125026736
+     ]
+    },
+    "missed": {
+     "value": 11.797998805515787,
+     "ci95": [
+      3.375078034115656,
+      21.72730384328431
+     ]
+    },
+    "false_organ": {
+     "value": 0.2589123436629323,
+     "ci95": [
+      0.156727375275939,
+      0.4081358780569034
+     ]
+    },
+    "confusion": {
+     "value": 0.47125891834497924,
+     "ci95": [
+      0.32254056773789846,
+      0.6450545676920741
+     ]
+    },
+    "outside": {
+     "value": 9.731434427951198,
+     "ci95": [
+      1.543361071577883,
+      19.49276512949771
+     ]
+    },
+    "missed_outside": {
+     "value": 9.731434427951198,
+     "ci95": [
+      1.543361071577883,
+      19.49276512949771
+     ]
+    },
+    "missed_kidney": {
+     "value": 1.2622990864885253,
+     "ci95": [
+      0.841440393841316,
+      1.814358395987182
+     ]
+    },
+    "missed_tumor": {
+     "value": 9.8919585251254,
+     "ci95": [
+      1.7238376363222774,
+      19.974751362124472
+     ]
+    },
+    "missed_cyst": {
+     "value": 0.6437411939018625,
+     "ci95": [
+      0.06534186084821908,
+      1.5227606503791922
+     ]
+    },
+    "kidney_as_tumor": {
+     "value": 0.00016670323024183304,
+     "ci95": [
+      0.0,
+      0.00046226691357901774
+     ]
+    },
+    "kidney_as_cyst": {
+     "value": 0.002267163931288929,
+     "ci95": [
+      5.5903661318006646e-05,
+      0.006541553418676738
+     ]
+    },
+    "tumor_as_kidney": {
+     "value": 0.36569131940716776,
+     "ci95": [
+      0.2410427584380146,
+      0.51183358773976
+     ]
+    },
+    "tumor_as_cyst": {
+     "value": 0.002156028444461041,
+     "ci95": [
+      0.00015800193812030153,
+      0.005470183903882022
+     ]
+    },
+    "cyst_as_kidney": {
+     "value": 0.0900753120740038,
+     "ci95": [
+      0.046015411836937505,
+      0.15197752949706259
+     ]
+    },
+    "cyst_as_tumor": {
+     "value": 0.01090239125781588,
+     "ci95": [
+      0.0001537752824312956,
+      0.02844439058019647
+     ]
+    }
+   },
+   "0.99": {
+    "wrong": {
+     "value": 7.5255283770018,
+     "ci95": [
+      1.212742065746533,
+      15.248763656694432
+     ]
+    },
+    "missed": {
+     "value": 7.481818790032391,
+     "ci95": [
+      1.1616042595805982,
+      15.22594710173179
+     ]
+    },
+    "false_organ": {
+     "value": 0.008079549892387508,
+     "ci95": [
+      0.0031943113187035085,
+      0.015914485869966983
+     ]
+    },
+    "confusion": {
+     "value": 0.035630037077021115,
+     "ci95": [
+      0.018714490616384794,
+      0.05905225136078121
+     ]
+    },
+    "outside": {
+     "value": 7.320438949609614,
+     "ci95": [
+      0.9875529742442336,
+      15.09355334477637
+     ]
+    },
+    "missed_outside": {
+     "value": 7.320438949609614,
+     "ci95": [
+      0.9875529742442336,
+      15.09355334477637
+     ]
+    },
+    "missed_kidney": {
+     "value": 0.3506880286854028,
+     "ci95": [
+      0.11667686161860698,
+      0.7003711989065395
+     ]
+    },
+    "missed_tumor": {
+     "value": 6.8328542282496185,
+     "ci95": [
+      0.641273877346661,
+      14.508155097683394
+     ]
+    },
+    "missed_cyst": {
+     "value": 0.29827653309737046,
+     "ci95": [
+      0.011955334993969616,
+      0.8101513919561545
+     ]
+    },
+    "kidney_as_tumor": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "kidney_as_cyst": {
+     "value": 0.000677926469650121,
+     "ci95": [
+      0.0,
+      0.002141769287627888
+     ]
+    },
+    "tumor_as_kidney": {
+     "value": 0.02960649369094955,
+     "ci95": [
+      0.013420630622008468,
+      0.051742374487722606
+     ]
+    },
+    "tumor_as_cyst": {
+     "value": 0.00012224903551067757,
+     "ci95": [
+      0.0,
+      0.0004061642300969539
+     ]
+    },
+    "cyst_as_kidney": {
+     "value": 0.005223367880910768,
+     "ci95": [
+      0.0019567737067946074,
+      0.009915510297586368
+     ]
+    },
+    "cyst_as_tumor": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "calib_pred4_isotonic": {
+   "0.9": {
+    "wrong": {
+     "value": 13.367176311782162,
+     "ci95": [
+      4.8325212589441,
+      23.437011444635157
+     ]
+    },
+    "missed": {
+     "value": 12.626202680454579,
+     "ci95": [
+      3.8563592681429064,
+      22.83527562575001
+     ]
+    },
+    "false_organ": {
+     "value": 0.31422447545717247,
+     "ci95": [
+      0.1975652840117706,
+      0.48124292063618573
+     ]
+    },
+    "confusion": {
+     "value": 0.4267491558704098,
+     "ci95": [
+      0.29559439785418,
+      0.5874788779006274
+     ]
+    },
+    "outside": {
+     "value": 9.731434427951198,
+     "ci95": [
+      1.543361071577883,
+      19.49276512949771
+     ]
+    },
+    "missed_outside": {
+     "value": 9.731434427951198,
+     "ci95": [
+      1.543361071577883,
+      19.49276512949771
+     ]
+    },
+    "missed_kidney": {
+     "value": 1.4782686780411616,
+     "ci95": [
+      0.975084628655425,
+      2.1007467216633744
+     ]
+    },
+    "missed_tumor": {
+     "value": 10.448269431539762,
+     "ci95": [
+      2.126072398910007,
+      20.578163600735834
+     ]
+    },
+    "missed_cyst": {
+     "value": 0.6996645708736561,
+     "ci95": [
+      0.08247610254768069,
+      1.6227207345758514
+     ]
+    },
+    "kidney_as_tumor": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "kidney_as_cyst": {
+     "value": 0.0016225781076871749,
+     "ci95": [
+      0.0,
+      0.004941466275741373
+     ]
+    },
+    "tumor_as_kidney": {
+     "value": 0.3316838604378338,
+     "ci95": [
+      0.21818725619537818,
+      0.46785088195821983
+     ]
+    },
+    "tumor_as_cyst": {
+     "value": 0.012980624861497399,
+     "ci95": [
+      0.000752191706358654,
+      0.03627619195793954
+     ]
+    },
+    "cyst_as_kidney": {
+     "value": 0.08046209246339142,
+     "ci95": [
+      0.041161477478368076,
+      0.13640742837759043
+     ]
+    },
+    "cyst_as_tumor": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "0.99": {
+    "wrong": {
+     "value": 7.990430345500224,
+     "ci95": [
+      1.588811385202769,
+      15.809661312510105
+     ]
+    },
+    "missed": {
+     "value": 7.9428754706865705,
+     "ci95": [
+      1.5399856987837313,
+      15.776041407589233
+     ]
+    },
+    "false_organ": {
+     "value": 0.009190904760666394,
+     "ci95": [
+      0.0032674697695151077,
+      0.018914303118257036
+     ]
+    },
+    "confusion": {
+     "value": 0.038363970052987174,
+     "ci95": [
+      0.0202768576574916,
+      0.06441916352660985
+     ]
+    },
+    "outside": {
+     "value": 7.320438949609614,
+     "ci95": [
+      0.9875529742442336,
+      15.09355334477637
+     ]
+    },
+    "missed_outside": {
+     "value": 7.320438949609614,
+     "ci95": [
+      0.9875529742442336,
+      15.09355334477637
+     ]
+    },
+    "missed_kidney": {
+     "value": 0.4529771307617915,
+     "ci95": [
+      0.18813333067578533,
+      0.8378888696257973
+     ]
+    },
+    "missed_tumor": {
+     "value": 7.099968370840449,
+     "ci95": [
+      0.8377588594938847,
+      14.868830810680073
+     ]
+    },
+    "missed_cyst": {
+     "value": 0.38992996908433025,
+     "ci95": [
+      0.021133374213429233,
+      1.0131162528794917
+     ]
+    },
+    "kidney_as_tumor": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "kidney_as_cyst": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "tumor_as_kidney": {
+     "value": 0.03256269764057139,
+     "ci95": [
+      0.015385780524603144,
+      0.05574933803397388
+     ]
+    },
+    "tumor_as_cyst": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "cyst_as_kidney": {
+     "value": 0.0058012724124157896,
+     "ci95": [
+      0.002008931106698427,
+      0.011264772585814029
+     ]
+    },
+    "cyst_as_tumor": {
+     "value": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  }
+ },
+ "percent_of_class": {
+  "T1": {
+   "0.9": {
+    "missed_kidney": {
+     "value": 3.881793034296458,
+     "ci95": [
+      2.85015852334312,
+      5.167359501034368
+     ]
+    },
+    "missed_tumor": {
+     "value": 42.40090030890701,
+     "ci95": [
+      13.720521810890508,
+      62.237560314794344
+     ]
+    },
+    "missed_cyst": {
+     "value": 24.88044036983779,
+     "ci95": [
+      8.137154990227563,
+      36.00571077872256
+     ]
+    }
+   },
+   "0.99": {
+    "missed_kidney": {
+     "value": 0.974597427135942,
+     "ci95": [
+      0.5048356985189253,
+      1.6575173066350402
+     ]
+    },
+    "missed_tumor": {
+     "value": 27.611769854707802,
+     "ci95": [
+      4.828893531561638,
+      44.750290572149765
+     ]
+    },
+    "missed_cyst": {
+     "value": 12.819720344331735,
+     "ci95": [
+      1.6457715789409497,
+      22.53808039664604
+     ]
+    }
+   }
+  },
+  "calib_pred8_predclass": {
+   "0.9": {
+    "missed_kidney": {
+     "value": 1.959546210351287,
+     "ci95": [
+      1.2138455596516415,
+      2.9757193345033732
+     ]
+    },
+    "missed_tumor": {
+     "value": 37.85656898434114,
+     "ci95": [
+      9.016436459840902,
+      58.545425791247766
+     ]
+    },
+    "missed_cyst": {
+     "value": 18.844549707526237,
+     "ci95": [
+      3.9752612063949178,
+      29.630935684253352
+     ]
+    }
+   },
+   "0.99": {
+    "missed_kidney": {
+     "value": 0.5443950684759457,
+     "ci95": [
+      0.16881372029597963,
+      1.1363394376181897
+     ]
+    },
+    "missed_tumor": {
+     "value": 26.149363323215066,
+     "ci95": [
+      3.325548690809297,
+      43.472093567945144
+     ]
+    },
+    "missed_cyst": {
+     "value": 8.73159432360156,
+     "ci95": [
+      0.7918541468522322,
+      16.44761591828485
+     ]
+    }
+   }
+  },
+  "calib_pred4_isotonic": {
+   "0.9": {
+    "missed_kidney": {
+     "value": 2.2948093815030237,
+     "ci95": [
+      1.4116121784670865,
+      3.4762362188170743
+     ]
+    },
+    "missed_tumor": {
+     "value": 39.98557328130868,
+     "ci95": [
+      10.863908303612247,
+      60.463153878733145
+     ]
+    },
+    "missed_cyst": {
+     "value": 20.48162197684935,
+     "ci95": [
+      4.897229192108599,
+      31.784743192341324
+     ]
+    }
+   },
+   "0.99": {
+    "missed_kidney": {
+     "value": 0.7031848707339905,
+     "ci95": [
+      0.2705616563962705,
+      1.3471945922083612
+     ]
+    },
+    "missed_tumor": {
+     "value": 27.17161032718284,
+     "ci95": [
+      4.4729338281748925,
+      44.399623529265405
+     ]
+    },
+    "missed_cyst": {
+     "value": 11.414610024139659,
+     "ci95": [
+      1.296841262063135,
+      20.729766904110754
+     ]
+    }
+   }
+  }
+ },
+ "per_case": {
+  "case_00003": {
+   "organ_region_voxels": 126940,
+   "T1@0.9": {
+    "wrong": 3640,
+    "missed": 257,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 576,
+    "missed": 9,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 1287,
+    "missed": 48,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 13,
+    "missed": 1,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 1513,
+    "missed": 46,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 20,
+    "missed": 3,
+    "missed_outside": 0
+   }
+  },
+  "case_00032": {
+   "organ_region_voxels": 88936,
+   "T1@0.9": {
+    "wrong": 2630,
+    "missed": 1088,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 112,
+    "missed": 66,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 921,
+    "missed": 351,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 4,
+    "missed": 2,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 1036,
+    "missed": 346,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 5,
+    "missed": 4,
+    "missed_outside": 0
+   }
+  },
+  "case_00047": {
+   "organ_region_voxels": 162740,
+   "T1@0.9": {
+    "wrong": 8603,
+    "missed": 6626,
+    "missed_outside": 228
+   },
+   "T1@0.99": {
+    "wrong": 1415,
+    "missed": 1230,
+    "missed_outside": 120
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 4017,
+    "missed": 2947,
+    "missed_outside": 228
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 171,
+    "missed": 157,
+    "missed_outside": 120
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 4521,
+    "missed": 3377,
+    "missed_outside": 228
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 562,
+    "missed": 547,
+    "missed_outside": 120
+   }
+  },
+  "case_00073": {
+   "organ_region_voxels": 310725,
+   "T1@0.9": {
+    "wrong": 55869,
+    "missed": 40502,
+    "missed_outside": 8177
+   },
+   "T1@0.99": {
+    "wrong": 14117,
+    "missed": 10925,
+    "missed_outside": 4501
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 22971,
+    "missed": 22024,
+    "missed_outside": 8177
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 5174,
+    "missed": 5168,
+    "missed_outside": 4501
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 29964,
+    "missed": 29132,
+    "missed_outside": 8177
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 8818,
+    "missed": 8808,
+    "missed_outside": 4501
+   }
+  },
+  "case_00083": {
+   "organ_region_voxels": 221619,
+   "T1@0.9": {
+    "wrong": 12842,
+    "missed": 7686,
+    "missed_outside": 1256
+   },
+   "T1@0.99": {
+    "wrong": 5356,
+    "missed": 3129,
+    "missed_outside": 1114
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 5404,
+    "missed": 4753,
+    "missed_outside": 1256
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 1562,
+    "missed": 1562,
+    "missed_outside": 1114
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 6052,
+    "missed": 5298,
+    "missed_outside": 1256
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 2475,
+    "missed": 2474,
+    "missed_outside": 1114
+   }
+  },
+  "case_00095": {
+   "organ_region_voxels": 138631,
+   "T1@0.9": {
+    "wrong": 8132,
+    "missed": 1218,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 2570,
+    "missed": 38,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 2517,
+    "missed": 260,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 33,
+    "missed": 4,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2453,
+    "missed": 263,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 68,
+    "missed": 10,
+    "missed_outside": 0
+   }
+  },
+  "case_00105": {
+   "organ_region_voxels": 118634,
+   "T1@0.9": {
+    "wrong": 5750,
+    "missed": 2849,
+    "missed_outside": 65
+   },
+   "T1@0.99": {
+    "wrong": 824,
+    "missed": 409,
+    "missed_outside": 30
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 2697,
+    "missed": 1203,
+    "missed_outside": 65
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 95,
+    "missed": 48,
+    "missed_outside": 30
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2773,
+    "missed": 1373,
+    "missed_outside": 65
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 253,
+    "missed": 205,
+    "missed_outside": 30
+   }
+  },
+  "case_00134": {
+   "organ_region_voxels": 142855,
+   "T1@0.9": {
+    "wrong": 6450,
+    "missed": 4645,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 845,
+    "missed": 603,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 2334,
+    "missed": 1746,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 96,
+    "missed": 18,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2418,
+    "missed": 1871,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 129,
+    "missed": 118,
+    "missed_outside": 0
+   }
+  },
+  "case_00135": {
+   "organ_region_voxels": 270417,
+   "T1@0.9": {
+    "wrong": 17594,
+    "missed": 16941,
+    "missed_outside": 1687
+   },
+   "T1@0.99": {
+    "wrong": 3408,
+    "missed": 3397,
+    "missed_outside": 884
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 8018,
+    "missed": 7805,
+    "missed_outside": 1687
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 1269,
+    "missed": 1269,
+    "missed_outside": 884
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 11650,
+    "missed": 11332,
+    "missed_outside": 1687
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 2588,
+    "missed": 2588,
+    "missed_outside": 884
+   }
+  },
+  "case_00139": {
+   "organ_region_voxels": 417788,
+   "T1@0.9": {
+    "wrong": 184340,
+    "missed": 178658,
+    "missed_outside": 137290
+   },
+   "T1@0.99": {
+    "wrong": 91129,
+    "missed": 90440,
+    "missed_outside": 84434
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 155724,
+    "missed": 152482,
+    "missed_outside": 137290
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 85374,
+    "missed": 85359,
+    "missed_outside": 84434
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 170157,
+    "missed": 167078,
+    "missed_outside": 137290
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 89194,
+    "missed": 89180,
+    "missed_outside": 84434
+   }
+  },
+  "case_00160": {
+   "organ_region_voxels": 141603,
+   "T1@0.9": {
+    "wrong": 9441,
+    "missed": 5169,
+    "missed_outside": 244
+   },
+   "T1@0.99": {
+    "wrong": 1736,
+    "missed": 648,
+    "missed_outside": 40
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 2313,
+    "missed": 2124,
+    "missed_outside": 244
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 213,
+    "missed": 212,
+    "missed_outside": 40
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2849,
+    "missed": 2575,
+    "missed_outside": 244
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 316,
+    "missed": 315,
+    "missed_outside": 40
+   }
+  },
+  "case_00164": {
+   "organ_region_voxels": 125701,
+   "T1@0.9": {
+    "wrong": 4381,
+    "missed": 2173,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 737,
+    "missed": 243,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 2260,
+    "missed": 745,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 140,
+    "missed": 44,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2429,
+    "missed": 787,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 165,
+    "missed": 77,
+    "missed_outside": 0
+   }
+  },
+  "case_00171": {
+   "organ_region_voxels": 174208,
+   "T1@0.9": {
+    "wrong": 6769,
+    "missed": 4249,
+    "missed_outside": 10
+   },
+   "T1@0.99": {
+    "wrong": 665,
+    "missed": 317,
+    "missed_outside": 10
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 1431,
+    "missed": 1278,
+    "missed_outside": 10
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 53,
+    "missed": 53,
+    "missed_outside": 10
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 1616,
+    "missed": 1448,
+    "missed_outside": 10
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 71,
+    "missed": 71,
+    "missed_outside": 10
+   }
+  },
+  "case_00179": {
+   "organ_region_voxels": 173080,
+   "T1@0.9": {
+    "wrong": 7443,
+    "missed": 3274,
+    "missed_outside": 98
+   },
+   "T1@0.99": {
+    "wrong": 821,
+    "missed": 271,
+    "missed_outside": 32
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 2140,
+    "missed": 1002,
+    "missed_outside": 98
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 111,
+    "missed": 78,
+    "missed_outside": 32
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2357,
+    "missed": 1199,
+    "missed_outside": 98
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 173,
+    "missed": 135,
+    "missed_outside": 32
+   }
+  },
+  "case_00189": {
+   "organ_region_voxels": 285345,
+   "T1@0.9": {
+    "wrong": 43505,
+    "missed": 40571,
+    "missed_outside": 15142
+   },
+   "T1@0.99": {
+    "wrong": 11327,
+    "missed": 11273,
+    "missed_outside": 7654
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 25118,
+    "missed": 24793,
+    "missed_outside": 15142
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 8223,
+    "missed": 8223,
+    "missed_outside": 7654
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 32292,
+    "missed": 31928,
+    "missed_outside": 15142
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 10433,
+    "missed": 10433,
+    "missed_outside": 7654
+   }
+  },
+  "case_00194": {
+   "organ_region_voxels": 119648,
+   "T1@0.9": {
+    "wrong": 6230,
+    "missed": 2536,
+    "missed_outside": 317
+   },
+   "T1@0.99": {
+    "wrong": 297,
+    "missed": 205,
+    "missed_outside": 46
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 1904,
+    "missed": 983,
+    "missed_outside": 317
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 56,
+    "missed": 56,
+    "missed_outside": 46
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2309,
+    "missed": 1331,
+    "missed_outside": 317
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 118,
+    "missed": 118,
+    "missed_outside": 46
+   }
+  },
+  "case_00200": {
+   "organ_region_voxels": 170666,
+   "T1@0.9": {
+    "wrong": 13908,
+    "missed": 8772,
+    "missed_outside": 500
+   },
+   "T1@0.99": {
+    "wrong": 1761,
+    "missed": 1449,
+    "missed_outside": 148
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 5292,
+    "missed": 3913,
+    "missed_outside": 500
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 323,
+    "missed": 281,
+    "missed_outside": 148
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 5826,
+    "missed": 4586,
+    "missed_outside": 500
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 763,
+    "missed": 713,
+    "missed_outside": 148
+   }
+  },
+  "case_00208": {
+   "organ_region_voxels": 119738,
+   "T1@0.9": {
+    "wrong": 4468,
+    "missed": 3773,
+    "missed_outside": 6
+   },
+   "T1@0.99": {
+    "wrong": 525,
+    "missed": 464,
+    "missed_outside": 4
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 1828,
+    "missed": 1494,
+    "missed_outside": 6
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 30,
+    "missed": 21,
+    "missed_outside": 4
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2044,
+    "missed": 1542,
+    "missed_outside": 6
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 105,
+    "missed": 99,
+    "missed_outside": 4
+   }
+  },
+  "case_00217": {
+   "organ_region_voxels": 163185,
+   "T1@0.9": {
+    "wrong": 18087,
+    "missed": 2707,
+    "missed_outside": 3
+   },
+   "T1@0.99": {
+    "wrong": 3483,
+    "missed": 981,
+    "missed_outside": 2
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 7466,
+    "missed": 1658,
+    "missed_outside": 3
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 423,
+    "missed": 68,
+    "missed_outside": 2
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 7730,
+    "missed": 1668,
+    "missed_outside": 3
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 729,
+    "missed": 289,
+    "missed_outside": 2
+   }
+  },
+  "case_00238": {
+   "organ_region_voxels": 148045,
+   "T1@0.9": {
+    "wrong": 10522,
+    "missed": 3230,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 1961,
+    "missed": 279,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 4317,
+    "missed": 1074,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 407,
+    "missed": 17,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 4313,
+    "missed": 1100,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 538,
+    "missed": 65,
+    "missed_outside": 0
+   }
+  },
+  "case_00255": {
+   "organ_region_voxels": 133228,
+   "T1@0.9": {
+    "wrong": 3594,
+    "missed": 2343,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 341,
+    "missed": 251,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 1431,
+    "missed": 895,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 9,
+    "missed": 2,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2312,
+    "missed": 862,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 9,
+    "missed": 2,
+    "missed_outside": 0
+   }
+  },
+  "case_00257": {
+   "organ_region_voxels": 103940,
+   "T1@0.9": {
+    "wrong": 6853,
+    "missed": 1457,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 1231,
+    "missed": 150,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 1744,
+    "missed": 459,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 34,
+    "missed": 15,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2101,
+    "missed": 620,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 104,
+    "missed": 83,
+    "missed_outside": 0
+   }
+  },
+  "case_00258": {
+   "organ_region_voxels": 153378,
+   "T1@0.9": {
+    "wrong": 8640,
+    "missed": 1383,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 513,
+    "missed": 119,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 1392,
+    "missed": 500,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 24,
+    "missed": 3,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 1481,
+    "missed": 494,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 22,
+    "missed": 3,
+    "missed_outside": 0
+   }
+  },
+  "case_00266": {
+   "organ_region_voxels": 93638,
+   "T1@0.9": {
+    "wrong": 5822,
+    "missed": 2057,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 1070,
+    "missed": 228,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 3015,
+    "missed": 678,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 370,
+    "missed": 56,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2820,
+    "missed": 697,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 384,
+    "missed": 55,
+    "missed_outside": 0
+   }
+  },
+  "case_00281": {
+   "organ_region_voxels": 178037,
+   "T1@0.9": {
+    "wrong": 16610,
+    "missed": 6663,
+    "missed_outside": 9
+   },
+   "T1@0.99": {
+    "wrong": 4951,
+    "missed": 1266,
+    "missed_outside": 2
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 3427,
+    "missed": 2900,
+    "missed_outside": 9
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 372,
+    "missed": 368,
+    "missed_outside": 2
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 4289,
+    "missed": 3692,
+    "missed_outside": 9
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 784,
+    "missed": 779,
+    "missed_outside": 2
+   }
+  },
+  "case_00402": {
+   "organ_region_voxels": 92800,
+   "T1@0.9": {
+    "wrong": 14659,
+    "missed": 14263,
+    "missed_outside": 5095
+   },
+   "T1@0.99": {
+    "wrong": 6469,
+    "missed": 6456,
+    "missed_outside": 3862
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 10121,
+    "missed": 10002,
+    "missed_outside": 5095
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 4003,
+    "missed": 4003,
+    "missed_outside": 3862
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 11508,
+    "missed": 11373,
+    "missed_outside": 5095
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 5852,
+    "missed": 5852,
+    "missed_outside": 3862
+   }
+  },
+  "case_00403": {
+   "organ_region_voxels": 143207,
+   "T1@0.9": {
+    "wrong": 20246,
+    "missed": 9839,
+    "missed_outside": 2635
+   },
+   "T1@0.99": {
+    "wrong": 7009,
+    "missed": 5316,
+    "missed_outside": 2621
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 7053,
+    "missed": 6805,
+    "missed_outside": 2635
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 2844,
+    "missed": 2843,
+    "missed_outside": 2621
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 7561,
+    "missed": 7325,
+    "missed_outside": 2635
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 4276,
+    "missed": 4275,
+    "missed_outside": 2621
+   }
+  },
+  "case_00406": {
+   "organ_region_voxels": 152007,
+   "T1@0.9": {
+    "wrong": 14094,
+    "missed": 10025,
+    "missed_outside": 3307
+   },
+   "T1@0.99": {
+    "wrong": 2089,
+    "missed": 2086,
+    "missed_outside": 1216
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 5763,
+    "missed": 5693,
+    "missed_outside": 3307
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 1245,
+    "missed": 1245,
+    "missed_outside": 1216
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 7389,
+    "missed": 7305,
+    "missed_outside": 3307
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 1763,
+    "missed": 1763,
+    "missed_outside": 1216
+   }
+  },
+  "case_00416": {
+   "organ_region_voxels": 134046,
+   "T1@0.9": {
+    "wrong": 9357,
+    "missed": 3031,
+    "missed_outside": 1
+   },
+   "T1@0.99": {
+    "wrong": 2277,
+    "missed": 461,
+    "missed_outside": 1
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 2791,
+    "missed": 1104,
+    "missed_outside": 1
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 87,
+    "missed": 54,
+    "missed_outside": 1
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2876,
+    "missed": 1217,
+    "missed_outside": 1
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 238,
+    "missed": 195,
+    "missed_outside": 1
+   }
+  },
+  "case_00417": {
+   "organ_region_voxels": 159360,
+   "T1@0.9": {
+    "wrong": 43754,
+    "missed": 41138,
+    "missed_outside": 29585
+   },
+   "T1@0.99": {
+    "wrong": 22218,
+    "missed": 22143,
+    "missed_outside": 19897
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 34887,
+    "missed": 34540,
+    "missed_outside": 29585
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 20244,
+    "missed": 20242,
+    "missed_outside": 19897
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 37946,
+    "missed": 37523,
+    "missed_outside": 29585
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 21617,
+    "missed": 21614,
+    "missed_outside": 19897
+   }
+  },
+  "case_00420": {
+   "organ_region_voxels": 153871,
+   "T1@0.9": {
+    "wrong": 9756,
+    "missed": 4078,
+    "missed_outside": 276
+   },
+   "T1@0.99": {
+    "wrong": 786,
+    "missed": 700,
+    "missed_outside": 251
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 4140,
+    "missed": 1707,
+    "missed_outside": 276
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 268,
+    "missed": 268,
+    "missed_outside": 251
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 4207,
+    "missed": 1961,
+    "missed_outside": 276
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 496,
+    "missed": 496,
+    "missed_outside": 251
+   }
+  },
+  "case_00424": {
+   "organ_region_voxels": 96725,
+   "T1@0.9": {
+    "wrong": 4133,
+    "missed": 2211,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 1114,
+    "missed": 183,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 2291,
+    "missed": 805,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 664,
+    "missed": 14,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2445,
+    "missed": 800,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 664,
+    "missed": 43,
+    "missed_outside": 0
+   }
+  },
+  "case_00431": {
+   "organ_region_voxels": 214761,
+   "T1@0.9": {
+    "wrong": 13408,
+    "missed": 6525,
+    "missed_outside": 289
+   },
+   "T1@0.99": {
+    "wrong": 2930,
+    "missed": 913,
+    "missed_outside": 34
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 6797,
+    "missed": 2276,
+    "missed_outside": 289
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 1057,
+    "missed": 422,
+    "missed_outside": 34
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 7898,
+    "missed": 3492,
+    "missed_outside": 289
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 1285,
+    "missed": 602,
+    "missed_outside": 34
+   }
+  },
+  "case_00439": {
+   "organ_region_voxels": 148910,
+   "T1@0.9": {
+    "wrong": 5242,
+    "missed": 3539,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 885,
+    "missed": 728,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 2145,
+    "missed": 1565,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 308,
+    "missed": 296,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2326,
+    "missed": 1618,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 386,
+    "missed": 369,
+    "missed_outside": 0
+   }
+  },
+  "case_00441": {
+   "organ_region_voxels": 84028,
+   "T1@0.9": {
+    "wrong": 5375,
+    "missed": 2592,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 1112,
+    "missed": 374,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 2360,
+    "missed": 1021,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 202,
+    "missed": 22,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 2402,
+    "missed": 1067,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 309,
+    "missed": 102,
+    "missed_outside": 0
+   }
+  },
+  "case_00442": {
+   "organ_region_voxels": 195146,
+   "T1@0.9": {
+    "wrong": 18841,
+    "missed": 3634,
+    "missed_outside": 15
+   },
+   "T1@0.99": {
+    "wrong": 2633,
+    "missed": 652,
+    "missed_outside": 14
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 2859,
+    "missed": 1471,
+    "missed_outside": 15
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 252,
+    "missed": 71,
+    "missed_outside": 14
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 3173,
+    "missed": 1738,
+    "missed_outside": 15
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 501,
+    "missed": 297,
+    "missed_outside": 14
+   }
+  },
+  "case_00445": {
+   "organ_region_voxels": 188003,
+   "T1@0.9": {
+    "wrong": 10241,
+    "missed": 8007,
+    "missed_outside": 110
+   },
+   "T1@0.99": {
+    "wrong": 2054,
+    "missed": 1780,
+    "missed_outside": 97
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 4415,
+    "missed": 3699,
+    "missed_outside": 110
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 559,
+    "missed": 545,
+    "missed_outside": 97
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 4837,
+    "missed": 4174,
+    "missed_outside": 110
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 1016,
+    "missed": 994,
+    "missed_outside": 97
+   }
+  },
+  "case_00449": {
+   "organ_region_voxels": 85157,
+   "T1@0.9": {
+    "wrong": 2884,
+    "missed": 2064,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 411,
+    "missed": 241,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 1433,
+    "missed": 892,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 22,
+    "missed": 9,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 1413,
+    "missed": 867,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 25,
+    "missed": 9,
+    "missed_outside": 0
+   }
+  },
+  "case_00460": {
+   "organ_region_voxels": 129405,
+   "T1@0.9": {
+    "wrong": 11070,
+    "missed": 6832,
+    "missed_outside": 74
+   },
+   "T1@0.99": {
+    "wrong": 2582,
+    "missed": 1960,
+    "missed_outside": 17
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 6172,
+    "missed": 3661,
+    "missed_outside": 74
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 599,
+    "missed": 534,
+    "missed_outside": 17
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 6854,
+    "missed": 4131,
+    "missed_outside": 74
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 911,
+    "missed": 841,
+    "missed_outside": 17
+   }
+  },
+  "case_00492": {
+   "organ_region_voxels": 215652,
+   "T1@0.9": {
+    "wrong": 13613,
+    "missed": 11306,
+    "missed_outside": 607
+   },
+   "T1@0.99": {
+    "wrong": 1890,
+    "missed": 1578,
+    "missed_outside": 50
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 5599,
+    "missed": 4556,
+    "missed_outside": 607
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 541,
+    "missed": 505,
+    "missed_outside": 50
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 7399,
+    "missed": 6330,
+    "missed_outside": 607
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 853,
+    "missed": 824,
+    "missed_outside": 50
+   }
+  },
+  "case_00499": {
+   "organ_region_voxels": 301275,
+   "T1@0.9": {
+    "wrong": 44937,
+    "missed": 24646,
+    "missed_outside": 3576
+   },
+   "T1@0.99": {
+    "wrong": 11784,
+    "missed": 7890,
+    "missed_outside": 1534
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 20632,
+    "missed": 15163,
+    "missed_outside": 3576
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 4217,
+    "missed": 4126,
+    "missed_outside": 1534
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 21010,
+    "missed": 16525,
+    "missed_outside": 3576
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 5763,
+    "missed": 5660,
+    "missed_outside": 1534
+   }
+  },
+  "case_00509": {
+   "organ_region_voxels": 201483,
+   "T1@0.9": {
+    "wrong": 7347,
+    "missed": 1924,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 2028,
+    "missed": 106,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 3753,
+    "missed": 425,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 138,
+    "missed": 8,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 3845,
+    "missed": 457,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 186,
+    "missed": 10,
+    "missed_outside": 0
+   }
+  },
+  "case_00519": {
+   "organ_region_voxels": 185107,
+   "T1@0.9": {
+    "wrong": 55431,
+    "missed": 37650,
+    "missed_outside": 20442
+   },
+   "T1@0.99": {
+    "wrong": 29387,
+    "missed": 24392,
+    "missed_outside": 17063
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 32189,
+    "missed": 31700,
+    "missed_outside": 20442
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 18084,
+    "missed": 18037,
+    "missed_outside": 17063
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 33254,
+    "missed": 33033,
+    "missed_outside": 20442
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 22352,
+    "missed": 22298,
+    "missed_outside": 17063
+   }
+  },
+  "case_00526": {
+   "organ_region_voxels": 342137,
+   "T1@0.9": {
+    "wrong": 39498,
+    "missed": 34183,
+    "missed_outside": 12101
+   },
+   "T1@0.99": {
+    "wrong": 12698,
+    "missed": 12356,
+    "missed_outside": 7090
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 23536,
+    "missed": 21707,
+    "missed_outside": 12101
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 7837,
+    "missed": 7791,
+    "missed_outside": 7090
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 29074,
+    "missed": 27067,
+    "missed_outside": 12101
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 10879,
+    "missed": 10834,
+    "missed_outside": 7090
+   }
+  },
+  "case_00531": {
+   "organ_region_voxels": 655508,
+   "T1@0.9": {
+    "wrong": 475410,
+    "missed": 470022,
+    "missed_outside": 433232
+   },
+   "T1@0.99": {
+    "wrong": 353282,
+    "missed": 352555,
+    "missed_outside": 344850
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 450525,
+    "missed": 450150,
+    "missed_outside": 433232
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 345495,
+    "missed": 345495,
+    "missed_outside": 344850
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 460817,
+    "missed": 460382,
+    "missed_outside": 433232
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 350431,
+    "missed": 350431,
+    "missed_outside": 344850
+   }
+  },
+  "case_00542": {
+   "organ_region_voxels": 230439,
+   "T1@0.9": {
+    "wrong": 16081,
+    "missed": 12659,
+    "missed_outside": 723
+   },
+   "T1@0.99": {
+    "wrong": 3654,
+    "missed": 3061,
+    "missed_outside": 623
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 6999,
+    "missed": 5940,
+    "missed_outside": 723
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 1199,
+    "missed": 1092,
+    "missed_outside": 623
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 7686,
+    "missed": 6735,
+    "missed_outside": 723
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 1864,
+    "missed": 1755,
+    "missed_outside": 623
+   }
+  },
+  "case_00563": {
+   "organ_region_voxels": 117480,
+   "T1@0.9": {
+    "wrong": 18425,
+    "missed": 9362,
+    "missed_outside": 266
+   },
+   "T1@0.99": {
+    "wrong": 2710,
+    "missed": 1345,
+    "missed_outside": 170
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 3651,
+    "missed": 3604,
+    "missed_outside": 266
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 225,
+    "missed": 225,
+    "missed_outside": 170
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 5546,
+    "missed": 5512,
+    "missed_outside": 266
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 835,
+    "missed": 835,
+    "missed_outside": 170
+   }
+  },
+  "case_00581": {
+   "organ_region_voxels": 110320,
+   "T1@0.9": {
+    "wrong": 2832,
+    "missed": 1393,
+    "missed_outside": 0
+   },
+   "T1@0.99": {
+    "wrong": 551,
+    "missed": 73,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 1411,
+    "missed": 403,
+    "missed_outside": 0
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 198,
+    "missed": 2,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 1567,
+    "missed": 475,
+    "missed_outside": 0
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 234,
+    "missed": 10,
+    "missed_outside": 0
+   }
+  },
+  "case_00582": {
+   "organ_region_voxels": 378474,
+   "T1@0.9": {
+    "wrong": 239912,
+    "missed": 226656,
+    "missed_outside": 198271
+   },
+   "T1@0.99": {
+    "wrong": 173661,
+    "missed": 169363,
+    "missed_outside": 160284
+   },
+   "calib_pred8_predclass@0.9": {
+    "wrong": 214798,
+    "missed": 214583,
+    "missed_outside": 198271
+   },
+   "calib_pred8_predclass@0.99": {
+    "wrong": 162282,
+    "missed": 162282,
+    "missed_outside": 160284
+   },
+   "calib_pred4_isotonic@0.9": {
+    "wrong": 220444,
+    "missed": 220357,
+    "missed_outside": 198271
+   },
+   "calib_pred4_isotonic@0.99": {
+    "wrong": 167419,
+    "missed": 167419,
+    "missed_outside": 160284
+   }
+  }
+ }
+}

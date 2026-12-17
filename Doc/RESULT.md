@@ -1,7 +1,7 @@
 # Calibrating the confidence of the LocBAM kidney segmentation model (KiTS23)
 
 ## Summary
-The segmentation model (BasicUnetLocBAMs2, trained on KiTS23) gives voxel probabilities that are **overconfident**: in the organ region, voxels it reports at ~85% confidence are correct ~74% of the time. We fitted a post-hoc calibrator that rescales the model's outputs without retraining and without changing the segmentation. We froze it, then tested it once on **316 KiTS23 cases that had never been used**.
+The segmentation model (BasicUnetLocBAMs2, trained on KiTS23) gives voxel probabilities that are **overconfident**: over the whole scan, voxels it reports at ~84% confidence are correct ~74% of the time, and in the organ region only ~55% of the time (316 confirmation cases). We fitted a post-hoc calibrator that rescales the model's outputs without retraining and without changing the segmentation. We froze it, then tested it once on **316 KiTS23 cases that had never been used**.
 
 - **All seven pre-registered hypotheses were confirmed.** Whole-volume NLL fell from 0.01247 to 0.01145 (change −0.00103, 95% CI [−0.00154, −0.00067]). Top-label calibration error in the organ region fell from 0.183 to 0.118. Dice is unchanged by construction.
 - **The originally planned single global temperature did not help** and made the organ region slightly worse.
@@ -122,11 +122,14 @@ Results are from `confidence_usefulness.py`.
 
 ### 4.3 The dominant failure: confident misses
 - **Organ region (uses labels):** ranking got worse after calibration. AURC was 0.231 raw, 0.311 per-class temperature, 0.346 isotonic (wide CIs). In all three, keeping only the most confident voxels raised the error rate.
-- **Diagnosis, first 20 test patients:**
-  - 4.0% of organ-region voxels are wrong with confidence ≥ 0.99;
-  - 3.5 of those percentage points are organ voxels predicted background, i.e. missed organ;
-  - 3.2 points lie outside the calibrated region;
-  - confident confusions between organ classes are rare (tumor called kidney: 0.1 points).
+- **Diagnosis, all 49 test patients** (raw model; `Src/Analyses/Calibration/confident_misses.py`, results in `Doc/results/exploratory_confident_misses/`):
+  - 8.9% [2.4, 16.5] of organ-region voxels are wrong with confidence ≥ 0.99;
+  - 8.3 of those percentage points are organ voxels predicted background, i.e. missed organ;
+  - 7.3 points lie more than 8 voxels from the predicted organ, outside the calibrated region;
+  - confident confusions between organ classes are rare (tumor called kidney: 0.1 points);
+  - 27.6% [4.8, 44.8] of all true tumor voxels are missed with confidence ≥ 0.99 (kidney: 1.0%);
+  - the errors are concentrated: 3 patients produce 77% of them (case_00531 alone 44%); without those 3, 2.4% of organ-region voxels are confidently wrong. The first 20 patients alone give 4.0%, the figure reported in an earlier version of this file.
+  - after the selected calibrator: 7.5% (isotonic 8.0%). The confidently wrong voxels that remain lie almost entirely outside the calibrated region.
 - **Why ranking got worse:** these missed voxels keep their raw, near-certain confidence while calibration lowers confidence near the prediction, so they rise to the top of the ranking.
 - **Implication:** this is a limitation of the model, not of the calibration.
 

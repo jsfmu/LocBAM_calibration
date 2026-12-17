@@ -1,0 +1,8 @@
+{
+ "case": "case_00531",
+ "axial_slice_z": 81,
+ "organ_region_voxels": 655508,
+ "wrong_at_cutoff_raw": 353282,
+ "wrong_at_cutoff_calibrated": 345495,
+ "wrong_at_cutoff_raw_outside_calibrated_region": 344850
+}

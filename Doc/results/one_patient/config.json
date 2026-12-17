@@ -1,0 +1,26 @@
+{
+ "train_case": "case_00084",
+ "test_case": "case_00099",
+ "calib_case": "case_00143",
+ "runs": "original,smooth",
+ "smoothing": 0.1,
+ "steps": 1000,
+ "eval_every": 100,
+ "crops": 64,
+ "lr": 0.01,
+ "seed": 0,
+ "out": "data/checkpoints/runs/one_patient",
+ "device": "mps",
+ "patch": [
+  32,
+  32,
+  32
+ ],
+ "spacing": [
+  1.5,
+  1.5,
+  1.5
+ ],
+ "dilate": 8,
+ "ece_bins": 15
+}

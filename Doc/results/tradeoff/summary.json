@@ -1,0 +1,67 @@
+{
+ "source": "Doc/results/confirmation/metrics.json",
+ "n_patients": 316,
+ "note": "best cut-offs are picked on the same patients: descriptive, not tuned operating points",
+ "best_tumor_dice": {
+  "T1": {
+   "dice": 0.5919143103586355,
+   "t": 0.19,
+   "recall": 0.6034682065569202,
+   "precision": 0.5807945205664871
+  },
+  "calib_pred8_predclass": {
+   "dice": 0.5931066752817276,
+   "t": 0.24,
+   "recall": 0.6076952893744119,
+   "precision": 0.5792020822924638
+  }
+ },
+ "precision_at_recall": {
+  "0.3": {
+   "T1": 0.772861075698457,
+   "calib_pred8_predclass": 0.7608903756340392
+  },
+  "0.4": {
+   "T1": 0.7259642641414092,
+   "calib_pred8_predclass": 0.7191584183000814
+  },
+  "0.5": {
+   "T1": 0.6616763911524557,
+   "calib_pred8_predclass": 0.6592771161459999
+  },
+  "0.6": {
+   "T1": 0.584047843790218,
+   "calib_pred8_predclass": 0.585948713757629
+  },
+  "0.7": {
+   "T1": 0.46833431258747393,
+   "calib_pred8_predclass": 0.48433791169095675
+  },
+  "0.8": {
+   "T1": 0.2914493811434907,
+   "calib_pred8_predclass": 0.3291131911799463
+  }
+ },
+ "same_recall_cutoff": {
+  "0.1": {
+   "raw_recall": 0.6712227161888263,
+   "calibrated_cutoff": 0.16168449035262225
+  },
+  "0.3": {
+   "raw_recall": 0.5467372719693099,
+   "calibrated_cutoff": 0.3300340399016882
+  },
+  "0.5": {
+   "raw_recall": 0.4638979812028774,
+   "calibrated_cutoff": 0.42293325743215826
+  },
+  "0.7": {
+   "raw_recall": 0.3797508192458571,
+   "calibrated_cutoff": 0.48663464474755697
+  },
+  "0.9": {
+   "raw_recall": 0.24332904824965673,
+   "calibrated_cutoff": 0.6008901128879305
+  }
+ }
+}
