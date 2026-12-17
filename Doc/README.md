@@ -13,7 +13,7 @@
 | `results/calibrator_selection/` | 5-fold CV selection table, method × dilation. `selection_table.py`. |
 | `results/tradeoff/` | Raw vs calibrated tumor detection on the 316 confirmation cases: precision–recall curve, cut-off mapping, best Dice. `tradeoff_check.ipynb`. |
 | `results/one_patient/` | Training on one patient, with and without label smoothing: run log and figures. `one_patient_tradeoff.ipynb`. |
-| `results/figures/` | Case figures from the frozen checkpoint: three-plane overlay and raw vs calibrated confidence, for a typical case (case_00281) and the worst confident-miss case (case_00531). `case_figures.py`. |
+| `results/figures/` | Case figures from the frozen checkpoint: three-plane overlay and raw vs calibrated confidence, for a typical case (case_00281) and the worst confident-miss case (case_00531). `case_figures.py`. `viewer3d_<case>.png` (cropped) and `viewer3d_<case>_full.png` are screenshots of the 3D viewer (TP green, FP red, FN yellow), taken with headless Chrome from `Data/cache/851c43ca5339/viewer3d/index.html#<case>`. |
 
 `Src/Analyses/Mask_extraction_visualization/ct_prediction_overlay_kits.pdf` predates this study (it shows an
 older prediction, with the Axial and Sagittal titles swapped); use `results/figures/overlay_*.png` instead.
