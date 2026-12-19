@@ -1,0 +1,8 @@
+| metric                      |   patients |   calibrated better |   original better |   % calibrated better |   median change |   worst loss (largest increase) |   best gain |
+|:----------------------------|-----------:|--------------------:|------------------:|----------------------:|----------------:|--------------------------------:|------------:|
+| NLL, whole volume           |        316 |                 204 |               112 |                 64.56 |      -0.0001997 |                        0.002985 |     -0.0386 |
+| NLL, organ region           |        316 |                 306 |                10 |                 96.84 |      -0.06884   |                        0.07926  |     -2.075  |
+| Brier, organ region         |        316 |                 291 |                25 |                 92.09 |      -0.01986   |                        0.0444   |     -0.2041 |
+| Top-label ECE, organ region |        316 |                 306 |                10 |                 96.84 |      -0.03399   |                        0.06076  |     -0.1457 |
+| Tumor ECE, organ region     |        316 |                 200 |               116 |                 63.29 |      -0.005133  |                        0.1317   |     -0.1041 |
+| Kidney ECE, organ region    |        316 |                 173 |               143 |                 54.75 |      -0.003598  |                        0.06096  |     -0.0606 |

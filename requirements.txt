@@ -8,3 +8,5 @@ SimpleITK
 scipy
 ipywidgets
 scikit-image  # marching cubes in Src/Analyses/Calibration/build_3d_viewer.py
+tabulate
+pandas

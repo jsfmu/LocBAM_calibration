@@ -1,0 +1,55 @@
+{
+ "case": "case_00531",
+ "cutoff": 0.5,
+ "axial_slice": 72,
+ "argmax_identical": true,
+ "gt_tumor_voxels_outside_calibrated_region": 432647,
+ "orig": {
+  "organ_region": {
+   "mean_confidence": 0.9472407102584839,
+   "accuracy": 0.1842952336203372
+  },
+  "calibrated_region": {
+   "mean_confidence": 0.9015231728553772,
+   "accuracy": 0.7385725918264047
+  },
+  "kidney_at_cutoff": {
+   "found": 101539,
+   "true": 145834,
+   "recall": 0.665098673834634,
+   "precision": 0.9552388737332453,
+   "dice": 0.7841922926107538
+  },
+  "tumor_at_cutoff": {
+   "found": 35166,
+   "true": 501690,
+   "recall": 0.04418864238872611,
+   "precision": 0.6304100551669226,
+   "dice": 0.08258825457850895
+  }
+ },
+ "cal": {
+  "organ_region": {
+   "mean_confidence": 0.9207338094711304,
+   "accuracy": 0.1842952336203372
+  },
+  "calibrated_region": {
+   "mean_confidence": 0.8386017680168152,
+   "accuracy": 0.7385725918264047
+  },
+  "kidney_at_cutoff": {
+   "found": 100491,
+   "true": 145834,
+   "recall": 0.6597158412990112,
+   "precision": 0.957389218935029,
+   "dice": 0.7811549781792347
+  },
+  "tumor_at_cutoff": {
+   "found": 22714,
+   "true": 501690,
+   "recall": 0.027676453586876357,
+   "precision": 0.6112969974465088,
+   "dice": 0.052955355031616844
+  }
+ }
+}

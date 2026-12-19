@@ -12,6 +12,7 @@
 | `results/exploratory_confident_misses/` | Where the confidently wrong voxels are (49 test patients), with per-patient counts. `confident_misses.py`. |
 | `results/calibrator_selection/` | 5-fold CV selection table, method × dilation. `selection_table.py`. |
 | `results/tradeoff/` | Raw vs calibrated tumor detection on the 316 confirmation cases: precision–recall curve, cut-off mapping, best Dice. `tradeoff_check.ipynb`. |
+| `results/calibrated_vs_raw/` | Calibrated vs original UNet head-to-head (316 confirmation + 49 exploratory): calibration metrics, argmax Dice, the tradeoff at fixed cut-off vs matched recall, per-patient wins/losses, reliability, usefulness, scorecard; `screenshots/` holds 3D-viewer raw vs calibrated panels; `cases/` holds per-case original vs calibrated figures at a fixed cut-off (`case_tradeoff.py`). `calibrated_vs_raw.ipynb` (built by `build_calibrated_vs_raw_nb.py`), `viewer_screenshots.py`. |
 | `results/one_patient/` | Training on one patient, with and without label smoothing: run log and figures. `one_patient_tradeoff.ipynb`. |
 | `results/figures/` | Case figures from the frozen checkpoint: three-plane overlay and raw vs calibrated confidence, for a typical case (case_00281) and the worst confident-miss case (case_00531). `case_figures.py`. `viewer3d_<case>.png` (cropped) and `viewer3d_<case>_full.png` are screenshots of the 3D viewer (TP green, FP red, FN yellow), taken with headless Chrome from `Data/cache/851c43ca5339/viewer3d/index.html#<case>`. |
 
